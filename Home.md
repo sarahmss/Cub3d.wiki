@@ -5,14 +5,6 @@ representation using the Ray-Casting principles
 mentioned earlier.
 
 
-## Alowd Functions
-
-|  fd handling functions |  Definition   |
-| ------------------- | ------------------- |
-|    Open       | |
-|    Close      | |
-|    Read       | |
-|    Write      | |
 
 
 
