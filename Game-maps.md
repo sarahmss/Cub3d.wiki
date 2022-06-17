@@ -15,4 +15,4 @@ Here we will use Dosbox and TED5 to generate some maps for Cub3d.
     *  in home press `CTRL + h` to see hiden files
     *  open ~/.dosbox/dosbox-0.74-3.conf or any other version
     *  add [`mount disk /path/to/TED5`: to mount map manager folder; `disk:`: to change to the mounted directory] at the end of file
-3. [TED5](https://keenwiki.shikadi.net/wiki/TED5#Installing)
+3. [TED5](https://github.com/Fleex255/TED5)
