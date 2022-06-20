@@ -30,5 +30,8 @@ Some assumptions to keep algorithm simple:
     Y += Yinc;
 }`
 
-### Brasenham's line algorithme
-1. 
+### Brasenham's line algorithm
+1. Always increase x by 1 and choose if keep in y or go to y + 1 this means
+> from any position (Xk, Yk) we need to choose (based in point that is closer to the original line) between (Xk + 1, Yk) and (Xk + 1, Yk + 1)
+![image](https://user-images.githubusercontent.com/62228465/174507093-b6d0df0e-7fa0-47e3-ad14-29bad84f304a.png)
+
