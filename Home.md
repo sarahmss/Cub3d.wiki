@@ -8,6 +8,7 @@ In mandatory part, to illustrate the process of ray-casting we will create a maz
 1. Walls are always perpendicular to the floor
 2. floor is always flat
 3. Only vertical lines will be drowned
+
 To do so, we have to calculate the distance between the player and ever wall in his field of vision.
 
 
