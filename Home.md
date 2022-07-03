@@ -15,7 +15,7 @@ To do so, we have to calculate the distance between the player and ever wall in 
 ***
 
 # Useful links:
-[Roguelike Vision Algorithms](www.adammil.net/blog/v125_Roguelike_Vision_Algorithms.html#raycast)
-[ Ray-Casting Tutorial ](https://permadi.com/1996/05/ray-casting-tutorial-table-of-contents/)
-[Lode's Computer Graphics Tutorial Raycasting](https://lodev.org/cgtutor/raycasting.html#Performance)
+1. [Roguelike Vision Algorithms](www.adammil.net/blog/v125_Roguelike_Vision_Algorithms.html#raycast)
+2. [ Ray-Casting Tutorial ](https://permadi.com/1996/05/ray-casting-tutorial-table-of-contents/)
+3. [Lode's Computer Graphics Tutorial Raycasting](https://lodev.org/cgtutor/raycasting.html#Performance)
 
