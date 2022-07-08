@@ -24,7 +24,7 @@ Raycasting is a rendering technique to create a 3D perspective in a 2D map. it b
 5. Relationship between player and project plane
 ![FOV](https://user-images.githubusercontent.com/62228465/177058325-405c60dc-19c1-4936-b93b-360ab296e195.jpeg)
 
-### ALgorithme
+### Algorithme
     1. Define a ray angle in relation of player FOV
     2. Create a ray loop. This loop will iterate the screen width
     3. Get the sin and cos of the ray angle to discover the numbers to increment to follow forward with the ray
