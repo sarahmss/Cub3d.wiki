@@ -18,10 +18,13 @@ Now we have a map rendered we can put a player in game. Here we will draw a circ
 
 To update player position we must know in each direction we are moving. This info is stored in `double rotation_angle` whcih can decrease or increase as fast as `double rotation_speed`
 
-
-
 ![map](https://user-images.githubusercontent.com/62228465/178038583-ece7b924-214f-425c-87e4-71a35799669a.png)  ![mini_map](https://user-images.githubusercontent.com/62228465/178040888-5e4f6ec1-9a5c-45d9-a694-a36b31e655fd.gif)
+### Rays
+1. Calculate the number of rays 
+![num_rays](https://user-images.githubusercontent.com/62228465/178158645-b780824a-2167-491b-bbd4-d5bbb387290a.jpeg =100x20)
 
+
+![casting](https://user-images.githubusercontent.com/62228465/178158247-43ea25a0-e9a1-4db6-8a4f-12be6b4af08d.gif)
 
 
 
