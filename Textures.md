@@ -14,7 +14,9 @@ To add textures in our world we will use a technique called texture mapping wher
 X PixMap (XPM) is an [image file format](https://en.wikipedia.org/wiki/Image_file_formats) used by the [X Window System](https://en.wikipedia.org/wiki/X_Window_System)[2]
 
 ### How to do that using minilibx 
-First of all, minilibx has some functions
+
+First of all, to read from a file to a image object, you need either the XMP or PNG format. In order to read we can call the functions mlx_xpm_file_to_image and mlx_png_file_to_image accordingly. Both functions accept exactly the same parameters and their usage is identical. If the img variable is equal to NULL, it means that the image reading has failed. It will also set the img_width and img_height accordingly, which is ideal when reading sprites.[4]
+
 
 <div align="center">
 
@@ -29,3 +31,4 @@ First of all, minilibx has some functions
 * [1] [texture-mapping](https://www.techtarget.com/whatis/definition/texture-mapping)
 * [2] [X pix map](https://en.wikipedia.org/wiki/X_PixMap)
 * [3] [ray-casting-tutorial-10](https://permadi.com/1996/05/ray-casting-tutorial-10/)
+* [4] [images](https://harm-smits.github.io/42docs/libs/minilibx/images.html)
